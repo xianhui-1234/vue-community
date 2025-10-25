@@ -1,0 +1,33 @@
+:root {
+  --bg-soft: #f5f7fb;
+  --brand-primary: #2563eb;
+  --brand-accent: #22d3ee;
+  --text-strong: #1f2933;
+  --text-soft: #52606d;
+  --danger: #ef4444;
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-soft);
+  color: var(--text-strong);
+}
+
+a {
+  color: var(--brand-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.el-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.el-main {
+  padding: 0;
+}
